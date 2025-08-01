@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job List</title>
+</head>
+<body>
+    <h1>Job Listings</h1>
+    {% for job in jobs %}
+    <div>
+        <h2>{{job.title}}at {{job.company}}</h2>
+        <p>
+            {{job.description}}
+        </p>
+        <p><em>{{job.location}}</em></p>
+    </div>
+    {% endfor %}
+</body>
+</html>
